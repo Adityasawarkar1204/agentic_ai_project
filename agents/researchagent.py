@@ -1,20 +1,22 @@
+from transformers import pipeline
+
 class ResearchAgent:
     def __init__(self):
-        pass
+        self.summarizer = pipeline("summarization", model="facebook/bart-large-cnn")
 
     def act(self, topic):
         """
-        Research Agent:
+        Research Agent (Hugging Face):
         - Takes a topic
-        - Produces 3–4 key research notes
-        - Returns dictionary
+        - Generates 2–3 research insights using summarizer
         """
-        notes = [
-            f"The future of {topic} will involve collaboration between multiple autonomous AI systems.",
-            f"{topic} can automate tasks across industries such as healthcare, education, and transportation.",
-            f"Challenges in {topic} include safety, ethics, and accountability.",
-            f"In coming years, {topic} may reshape how humans and machines work together."
-        ]
+        text = f"{topic} is an important concept in AI. Explain its future and challenges."
+        summary = self.summarizer(text, max_length=50, min_length=20, do_sample=False)
+        
+        notes = summary[0]["summary_text"].split(". ")
+        
         return {"topic": topic, "notes": notes}
+
+
 
 
