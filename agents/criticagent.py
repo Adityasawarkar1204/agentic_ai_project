@@ -5,23 +5,22 @@ class CriticAgent:
     def act(self, input_data):
         """
         Critic Agent:
-        - Takes the draft
-        - Adds suggestions
-        - Returns dictionary with 'topic' and 'improved_draft'
+        - Reviews draft and adds suggestions
         """
         topic = input_data["topic"]
         draft = input_data["draft"]
 
         suggestions = [
-            "Add more real-world examples.",
-            "Include references or citations.",
-            "Make the introduction more detailed."
+            "Provide concrete examples of autonomous AI in daily life.",
+            "Add references to recent research or reports.",
+            "Discuss possible risks such as job loss or bias."
         ]
 
-        improved = draft + "\n\n--- Critic Suggestions ---\n"
+        improved = draft + "\n--- Critic Suggestions ---\n"
         for s in suggestions:
             improved += f"* {s}\n"
 
         return {"topic": topic, "improved_draft": improved}
+
 
 

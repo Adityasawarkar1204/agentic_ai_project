@@ -3,3 +3,7 @@
 [2025-10-27 10:39:18] Starting research on topic: Agentic AI
 [2025-10-27 10:41:57] Starting research on topic: Agentic AI
 [2025-10-27 10:41:57] Pipeline complete. Final article saved to outputs/final_article.txt
+[2025-10-27 11:56:55] Starting research on topic: agent design
+[2025-10-27 11:56:55] Pipeline complete. Final article saved to outputs/final_article.txt
+[2025-10-27 12:37:33] Starting research on topic: The future of Agentic AI and autonomous systems
+[2025-10-27 12:37:33] Pipeline complete. Final article saved to outputs/final_article.txt

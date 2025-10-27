@@ -5,21 +5,20 @@ class WriterAgent:
     def act(self, input_data):
         """
         Writer Agent:
-        - Takes research notes
-        - Builds a draft article
-        - Returns dictionary with 'topic' and 'draft'
+        - Takes notes from ResearchAgent
+        - Creates a draft article
         """
         topic = input_data["topic"]
         notes = input_data["notes"]
 
         draft = f"--- Draft Article on {topic} ---\n\n"
-        draft += f"{topic} is an important idea in Artificial Intelligence.\n\n"
-
-        for point in notes:
-            draft += f"- {point}\n"
-
-        draft += f"\nIn conclusion, {topic} helps in building structured AI systems."
+        draft += f"{topic} is becoming one of the most important areas of Artificial Intelligence.\n\n"
+        draft += "Key insights include:\n"
+        for note in notes:
+            draft += f"- {note}\n"
+        draft += f"\nIn conclusion, the future of {topic} will depend on innovation, regulation, and ethical design.\n"
 
         return {"topic": topic, "draft": draft}
+
 
 

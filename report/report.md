@@ -16,7 +16,7 @@ The system is designed as a **sequential pipeline**, where the output of one age
 This ensures that each agent has a clear role and the workflow is easy to follow.
 
 ### Workflow Steps
-1. The **user enters a topic** (e.g., *Agentic AI*).  
+1. The **user enters a topic** (e.g., *The future of Agentic AI and autonomous system*).  
 2. The **ResearchAgent** collects 3–4 key notes about the topic.  
 3. The **WriterAgent** takes these notes and creates a structured draft article.  
 4. The **CriticAgent** reviews the draft and adds suggestions for improvement.  
@@ -34,62 +34,68 @@ This design makes the workflow simple, transparent, and easy to debug.
 
 ### ResearchAgent
 - **Role:** Acts like a researcher.  
-- **Input:** A topic entered by the user (e.g., "Agentic AI").  
+- **Input:** A topic entered by the user (e.g., "The future of Agentic AI and autonomous systems*").  
 - **Process:** Generates 3–4 key notes or insights about the topic.  
 - **Output Format:**
   ```python
   {
-    "topic": "Agentic AI",
+    "topic": "The future of Agentic AI and autonomous systems",
     "notes": [
-        "Agentic AI allows multiple AI agents to work together.",
-        "Agentic AI is useful for tasks like research, writing, and analysis.",
-        ...
+        "The future of Agentic AI will involve collaboration between multiple autonomous systems.",
+        "Agentic AI can automate tasks in healthcare, education, and transportation.",
+        "Challenges include ethics, safety, and accountability.",
+        "It may reshape how humans and machines work together."
     ]
   }
 
 
 ## 4. Results
 
-The system was tested with the topic **"Agentic AI"**.  
+The system was tested with the topic **"The future of Agentic AI and autonomous systems"**.  
 The pipeline executed successfully and produced the expected output.  
 
 ### Console Log
-[2025-10-27 10:41:57] Starting research on topic: Agentic AI
-[2025-10-27 10:41:57] Pipeline complete. Final article saved to outputs/final_article.txt
+[2025-10-27 12:37:33] Starting research on topic: The future of Agentic AI and autonomous systems
+[2025-10-27 12:37:33] Pipeline complete. Final article saved to outputs/final_article.txt
+
 
 ### Generated Output (outputs/final_article.txt)
---- Draft Article on Agentic AI ---
+--- Draft Article on The future of Agentic AI and autonomous systems ---
 
-Agentic AI is an important idea in Artificial Intelligence.
+The future of Agentic AI and autonomous systems is becoming one of the most important areas of Artificial Intelligence.
 
-- Agentic AI allows multiple AI agents to work together.
-- Agentic AI is useful for tasks like research, writing, and analysis.
-- In Agentic AI, each agent has a role (Researcher, Writer, Critic).
-- Agentic AI can run step by step or in parallel using orchestration.
+Key insights include:
+- The future of The future of Agentic AI and autonomous systems will involve collaboration between multiple autonomous AI systems.
+- The future of Agentic AI and autonomous systems can automate tasks across industries such as healthcare, education, and transportation.
+- Challenges in The future of Agentic AI and autonomous systems include safety, ethics, and accountability.
+- In coming years, The future of Agentic AI and autonomous systems may reshape how humans and machines work together.
 
-In conclusion, Agentic AI helps in building structured AI systems.
+In conclusion, the future of The future of Agentic AI and autonomous systems will depend on innovation, regulation, and ethical design.
 
 --- Critic Suggestions ---
-* Add more real-world examples.
-* Include references or citations.
-* Make the introduction more detailed.
-
+* Provide concrete examples of autonomous AI in daily life.
+* Add references to recent research or reports.
+* Discuss possible risks such as job loss or bias.
 
 ## 5. Learnings & Improvements
-
 ### Learnings
-- Learned how to **design agents with clear roles** (Research, Writer, Critic).  
-- Understood how to **pass data step by step** between agents using dictionary formats.  
-- Gained experience in writing **modular Python code** with separate files and classes.  
-- Learned how to use an **Orchestrator** to connect multiple agents into one pipeline.  
-- Understood the importance of **logging** for reproducibility and debugging.  
-- Practiced preparing **project deliverables** (code, report, demo).  
+- Learned how to design agents with clear roles (Research, Writer, Critic).
+- Understood how to pass data step by step between agents using dictionary formats.
+- Gained experience in writing modular Python code with separate files and classes.
+- Learned how to use an Orchestrator to connect multiple agents into one pipeline.
+- Understood the importance of logging for reproducibility and debugging.
+- Practiced preparing project deliverables (code, report, demo) 
 
 ### Improvements (Future Scope)
-- Add an **iterative loop** (Critic → Writer → Critic) so the article improves multiple times.  
-- Connect the ResearchAgent to **real data sources** (Wikipedia API, web search) instead of static notes.  
-- Integrate **RAG (Retrieval-Augmented Generation)** for more factual accuracy.  
-- Add a **Streamlit/Gradio UI** for interactive demo instead of command line.  
-- Include **evaluation metrics** (e.g., readability score, token count) to measure article quality.  
-- Expand CriticAgent to check grammar and plagiarism in future versions.  
+  
+- Add an iterative loop (Critic → Writer → Critic) so the article improves multiple times.
 
+- Connect the ResearchAgent to real data sources (Wikipedia API, web search) instead of static notes.
+
+- Integrate RAG (Retrieval-Augmented Generation) for more factual accuracy.
+
+- Add a Streamlit/Gradio UI for interactive demo instead of command line.
+
+- Include evaluation metrics (e.g., readability score, token count) to measure article quality.
+
+- Expand CriticAgent to check grammar and plagiarism in future versions.

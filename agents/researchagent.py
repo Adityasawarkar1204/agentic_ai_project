@@ -5,16 +5,16 @@ class ResearchAgent:
     def act(self, topic):
         """
         Research Agent:
-        - Takes topic
-        - Creates 3-4 research notes
-        - Returns dictionary with 'topic' and 'notes'
+        - Takes a topic
+        - Produces 3–4 key research notes
+        - Returns dictionary
         """
         notes = [
-            f"{topic} allows multiple AI agents to work together.",
-            f"{topic} is useful for tasks like research, writing, and analysis.",
-            f"In {topic}, each agent has a role (Researcher, Writer, Critic).",
-            f"{topic} can run step by step or in parallel using orchestration."
+            f"The future of {topic} will involve collaboration between multiple autonomous AI systems.",
+            f"{topic} can automate tasks across industries such as healthcare, education, and transportation.",
+            f"Challenges in {topic} include safety, ethics, and accountability.",
+            f"In coming years, {topic} may reshape how humans and machines work together."
         ]
-
         return {"topic": topic, "notes": notes}
+
 
