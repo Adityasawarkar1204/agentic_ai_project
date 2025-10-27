@@ -1,0 +1,15 @@
+--- Draft Article on Agentic AI ---
+
+Agentic AI is an important idea in Artificial Intelligence.
+
+- Agentic AI allows multiple AI agents to work together.
+- Agentic AI is useful for tasks like research, writing, and analysis.
+- In Agentic AI, each agent has a role (Researcher, Writer, Critic).
+- Agentic AI can run step by step or in parallel using orchestration.
+
+In conclusion, Agentic AI helps in building structured AI systems.
+
+--- Critic Suggestions ---
+* Add more real-world examples.
+* Include references or citations.
+* Make the introduction more detailed.

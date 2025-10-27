@@ -1,0 +1,5 @@
+[2025-10-27 10:35:24] Starting research on topic: Agentic AI
+[2025-10-27 10:37:50] Starting research on topic: Agentic AI
+[2025-10-27 10:39:18] Starting research on topic: Agentic AI
+[2025-10-27 10:41:57] Starting research on topic: Agentic AI
+[2025-10-27 10:41:57] Pipeline complete. Final article saved to outputs/final_article.txt
